@@ -14,7 +14,6 @@ authors = [
 requires-python = ">=3.9"
 keywords = ["saudi arabia", "artificial intelligence", "open data", "statistics", "dataset"]
 classifiers = [
-    "License :: OSI Approved :: Creative Commons Attribution 4.0 International (CC BY 4.0)",
     "Topic :: Scientific/Engineering :: Information Analysis",
     "Intended Audience :: Science/Research",
     "Programming Language :: Python :: 3",
