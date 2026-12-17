@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "saudi-ai-statistics"
+version = "1.1.2"
+description = "Saudi Arabia AI Statistics 2026 — open dataset of official Saudi AI indicators (CC BY 4.0)"
+readme = "README.md"
+license = { text = "CC BY 4.0" }
+authors = [
+    { name = "SaudiWe", email = "info@saudiwe.com" },
+]
+requires-python = ">=3.9"
+keywords = ["saudi arabia", "artificial intelligence", "open data", "statistics", "dataset"]
+classifiers = [
+    "License :: OSI Approved :: Creative Commons Attribution 4.0 International (CC BY 4.0)",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+]
+
+[project.urls]
+Homepage = "https://saudiwe.com/en/data/"
+Documentation = "https://saudiwe.com/en/saudi-arabia-ai-statistics-2026/"
+DOI = "https://doi.org/10.5281/zenodo.25190857"
+Repository = "https://github.com/saudiwe/saudi-arabia-ai-statistics-2026"
+
+[project.scripts]
+saudi-ai-stats = "saudi_ai_statistics.cli:main"
+
+[project.optional-dependencies]
+pandas = ["pandas"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+saudi_ai_statistics = ["data/*.csv", "data/*.json"]
