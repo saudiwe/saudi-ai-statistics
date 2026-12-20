@@ -3,8 +3,8 @@
   "publisher": "SaudiWe",
   "url": "https://saudiwe.com/en/saudi-arabia-ai-statistics-2026/",
   "license": "CC BY 4.0",
-  "last_updated": "2026-12-14",
-  "version": "1.1",
+  "last_updated": "2026-12-19",
+  "version": "1.1.1",
   "statistics": [
     {
       "statistic": "AI-related business registrations (active)",
@@ -58,8 +58,8 @@
       "statistic": "Total AI training beneficiaries",
       "value": "1560000",
       "change": "1.56M+ incl. 14495+ specialists",
-      "source": "SDAIA June 2026 statement",
-      "source_url": "https://me.peoplemattersglobal.com/news/economy-policy/saudi-arabia-expands-ai-push-as-training-reaches-more-than-15-million-citizens-52251",
+      "source": "SDAIA via SPA (15 June 2026)",
+      "source_url": "https://www.spa.gov.sa/en/N2612574",
       "as_of": "2026-06"
     },
     {
@@ -99,7 +99,7 @@
       "value": "33.1",
       "change": "27.6% in 2024",
       "source": "GASTAT",
-      "source_url": "https://jornews.com/post/160621",
+      "source_url": "https://www.stats.gov.sa/documents/d/guest/establishments-ict-access-and-usage-statistics-2025-en-pdf",
       "as_of": "2025"
     },
     {
@@ -107,7 +107,7 @@
       "value": "61.1",
       "change": "",
       "source": "GASTAT",
-      "source_url": "https://jornews.com/post/160621",
+      "source_url": "https://www.stats.gov.sa/documents/d/guest/establishments-ict-access-and-usage-statistics-2025-en-pdf",
       "as_of": "2025"
     },
     {
